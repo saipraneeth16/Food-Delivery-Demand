@@ -79,6 +79,3 @@ drivers = ceil( expected_orders * avg_service_time_min / 60 )
 - Built an **end-to-end pipeline** (simulation → features → model → optimization).
 - Used **time-series style** aggregations (zone-hour) and **geo clustering** for zones.
 - Delivered **actionable ops insights** (peak-hour staffing & coverage map).
-
-## License
-MIT
