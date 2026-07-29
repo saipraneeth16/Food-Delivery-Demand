@@ -1,7 +1,6 @@
 # Food Delivery Demand Prediction
 
 Predict peak-hour demand, map delivery zones, and suggest optimal driver allocation for food delivery platforms (Swiggy/Zomato/UberEats or simulated data).  
-Designed for **intermediate Python** learners—clean code, comments, and ready to push to GitHub.
 
 ## Features
 - **Data simulation** if you don't have real data (orders + weather).
